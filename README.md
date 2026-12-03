@@ -10,10 +10,10 @@ I like building software and figuring out what it takes to run it: how services 
 
 ## Selected projects
 
-- **[localhost](https://github.com/Betzalel75/localhost)** — A Rust HTTP server that runs multiple sites with TOML-configured routing and supports file uploads.
-- **[smart-road](https://github.com/Betzalel75/smart-road)** — A Rust and SDL2 traffic simulator where vehicles adjust their speed as they cross an intersection.
-- **[netcalc-rs](https://github.com/Betzalel75/netcalc-rs)** — An offline IPv4 subnet and CIDR calculator built with Rust and Dioxus.
-- **Docker Compose lab** — An API gateway, inventory and billing services, RabbitMQ, and two PostgreSQL databases. Custom Dockerfiles build the images; Docker networks connect the services and volumes persist the data.
+- **[localhost](https://github.com/Betzalel75/localhost)** A Rust HTTP server that runs multiple sites with TOML-configured routing and supports file uploads.
+- **[smart-road](https://github.com/Betzalel75/smart-road)** A Rust and SDL2 traffic simulator where vehicles adjust their speed as they cross an intersection.
+- **[netcalc-rs](https://github.com/Betzalel75/netcalc-rs)** An offline IPv4 subnet and CIDR calculator built with Rust and Dioxus.
+- **Docker Compose lab** An API gateway, inventory and billing services, RabbitMQ, and two PostgreSQL databases. Custom Dockerfiles build the images; Docker networks connect the services and volumes persist the data.
 
 ## Stack & interests
 
