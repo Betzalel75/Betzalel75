@@ -31,3 +31,11 @@ I like building software and figuring out what it takes to run it: how services 
 <a href="https://github.com/Betzalel75?achievement=pull-shark&amp;tab=achievements"><img width="64" src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" alt="Pull Shark achievement"></a>
 
 [View GitHub achievements](https://github.com/Betzalel75?tab=achievements)
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Betzalel75&amp;style=for-the-badge&amp;color=orange" alt="Profile views">
+</p>
+
+<p align="center">
+  <img src="assets/github-snake.svg" alt="Animated snake on the GitHub contribution grid">
+</p>
