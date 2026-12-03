@@ -21,6 +21,46 @@ I like building software and figuring out what it takes to run it: how services 
 - **Application development:** Rust, Dioxus, C, Angular, REST APIs
 - **At the hardware edge:** embedded systems, IoT, and industrial electronics
 
+## Languages and Tools 
+<div>
+
+### Languages:
+| Rust | C | JS | C++ | GO | Java |
+|----------|----------|----------|-----|-----|-----|
+|  <img src="assets/rust.png" title="Rust"  alt="Rust" width="90" height="90"/> |  <img src="https://github.com/devicons/devicon/blob/master/icons/c/c-original.svg" title="C"  alt="C" width="55" height="55"/> |  <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="55" height="55"/> |  <img src="https://github.com/devicons/devicon/blob/master/icons/cplusplus/cplusplus-original.svg" title="C++" alt="C++" width="55" height="55"/>|  <img src="https://github.com/devicons/devicon/blob/master/icons/go/go-original-wordmark.svg" title="Go" alt="Go" width="55" height="55"/>|  <img src="https://github.com/devicons/devicon/blob/master/icons/java/java-original.svg" title="Java" alt="Java" width="55" height="55"/>| 
+
+
+### My tools for Data Manipulation & Visualisation:
+
+| MySQL | SQLite | PostgreSQL |
+|-------|--------|--------|
+|<img src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original-wordmark.svg" title="MySQL" alt="MySQL" width="55" height="55"/>|<img src="https://github.com/devicons/devicon/blob/master/icons/sqlite/sqlite-original-wordmark.svg" title="SQLite" alt="SQLite" width="55" height="55"/> |<img src="https://github.com/devicons/devicon/blob/master/icons/postgresql/postgresql-plain-wordmark.svg" title="PostgreSQL" alt="PostgreSQL" width="55" height="55"/> |
+
+  
+### Environments, Testing, Other:
+
+| nodejs | Git | Docker | Vmware | VBox | Postman |
+|--------|-----|--------|--------|------|---------|
+|<img src="https://github.com/devicons/devicon/blob/master/icons/nodejs/nodejs-original-wordmark.svg" title="nodejs" alt="NodeJS" width="55" height="55"/>|<img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original-wordmark.svg" title="Git" alt="Git" width="55" height="55"/>|<img src="https://github.com/devicons/devicon/blob/master/icons/docker/docker-original-wordmark.svg" title="Docker" alt="Docker" width="55" height="55"/>|<img src="assets/vmwareworkstation_113213.svg" title="VMw" alt="Vmw" width="55" height="55"/>|  <img src="https://banner2.cleanpng.com/20190501/xvt/kisspng-computer-icons-virtualbox-portable-network-graphic-virtualbox-icon-of-line-style-available-in-svg-5cca247f73f9e3.6112721115567514874751.jpg" title="VBox" alt="Vbox" width="55" height="55"/>|  <img src="https://github.com/devicons/devicon/blob/master/icons/postman/postman-original-wordmark.svg" title="Postman" alt="Postman" width="55" height="55"/>|
+
+
+### OS:
+
+| Kali | Linux Mint | Windows |
+|----------|----------|----------|
+| <img src="https://github.com/canaleal/devicon/blob/new-icon-kali-linux/icons/kalilinux/kalilinux-original-wordmark.svg" title="Kali Linux" alt="Kali Linux" width="55" height="55"/> | <img src="https://github.com/devicons/devicon/blob/master/icons/linuxmint/linuxmint-original.svg" title="Linux Mint" alt="Linux Mint" width="55" height="55"/> | <img src="https://github.com/devicons/devicon/blob/master/icons/windows11/windows11-original.svg" title="Windows" alt="Windows" width="55" height="55"/> |
+
+
+---
+
+<p align="center">
+  <img width="800" height="220" src="https://streak-stats.demolab.com?user=Betzalel75&theme=highcontrast&hide_border=true&border_radius=5&card_width=800">
+</p>
+
+---
+
+
+
 ## GitHub activity
 
 <img width="420" src="https://github-readme-stats-fast.vercel.app/api?username=Betzalel75&amp;show_icons=true&amp;theme=github_dark" alt="GitHub activity summary for Betzalel75">
